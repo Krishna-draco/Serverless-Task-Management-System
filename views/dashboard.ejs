@@ -1,0 +1,35 @@
+<%- include('partials/header', { title: title, user: user }) %>
+
+<div class="dashboard-container">
+    <div class="dashboard-header">
+        <h1>Welcome to Your Dashboard, <%= user.username %>! 🎉</h1>
+        <p class="welcome-message">You have successfully logged into the Task Management System</p>
+    </div>
+
+    <div class="dashboard-content">
+        <div class="user-info-card">
+            <h3>👤 Your Profile Information</h3>
+            <div class="user-details">
+                <div class="detail-item">
+                    <strong>Username:</strong>
+                    <span><%= user.username %></span>
+                </div>
+                <div class="detail-item">
+                    <strong>Email:</strong>
+                    <span><%= user.email %></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="quick-actions">
+            <h3>⚡ Quick Actions</h3>
+            <div class="action-buttons">
+                <a href="/create-task" class="btn btn-primary">➕ Create Task</a>
+                <a href="/view-tasks" class="btn btn-secondary">📋 View Tasks</a>
+                <a href="/" class="btn btn-outline">🏠 Home</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%- include('partials/footer') %>
